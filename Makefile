@@ -1,13 +1,13 @@
 CXX ?= g++
 CXXFLAGS ?= -std=c++17 -O2 -Wall -Wextra -Werror
 
-all: nerv-watch
+all: magi-watch
 
-nerv-watch: main.cpp
+magi-watch: main.cpp
 	$(CXX) $(CXXFLAGS) $< -o $@
 
-test: nerv-watch
-	! ./nerv-watch >/dev/null 2>&1
+test: magi-watch
+	! ./magi-watch >/dev/null 2>&1
 
 clean:
-	rm -f nerv-watch
+	rm -f magi-watch

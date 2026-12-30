@@ -1,4 +1,4 @@
-# nerv-watch
+# magi-watch
 
 Linux filesystem event watcher in C++ using `sys/inotify.h` and POSIX `read`/`close`.
 
@@ -6,14 +6,14 @@ Linux filesystem event watcher in C++ using `sys/inotify.h` and POSIX `read`/`cl
 
 ```bash
 make
-./nerv-watch <path>
+./magi-watch <path>
 ```
 
 ## Build
 
 ```bash
-git clone https://github.com/XcrusoX/nerv-watch.git
-cd nerv-watch
+git clone https://github.com/XcrusoX/magi-watch.git
+cd magi-watch
 make
 ```
 
